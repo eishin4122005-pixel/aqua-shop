@@ -65,7 +65,6 @@ export default function Register() {
 
             {error && <p className="text-red-500 text-sm">{error}</p>}
             
-            {/* ✅ SUBMIT BUTTON */}
             <Button
               type="submit"
               className="w-full bg-cyan-600 hover:bg-cyan-700"
